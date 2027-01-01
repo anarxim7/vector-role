@@ -1,0 +1,18 @@
+---
+vector_version: "0.39.0"
+
+vector_log_path: "/var/log/*.log"
+
+vector_read_from: "end"
+
+vector_clickhouse_host: "127.0.0.1"
+
+vector_clickhouse_port: 8123
+
+vector_clickhouse_database: "logs"
+
+vector_clickhouse_table: "vector_logs"
+
+vector_clickhouse_user: "vector"
+
+vector_clickhouse_password: ""
